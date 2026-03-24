@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Final Touch Cleaners | Laundry service in Kondhwa Pune</title>
+    <meta name="description" content="Final Touch Cleaners offers premium laundry, dry cleaning, and steam press services in Kondhwa Budruk, Pune. Iron/Press starting at just ₹8 per cloth!">
+    <meta name="keywords" content="Laundry service in Kondhwa Pune, Dry cleaning near me, Press service Pune, Affordable laundry, Final Touch Cleaners">
+    <meta name="author" content="Final Touch Cleaners">
+
+    <!-- Open Graph for Social Media Sharing -->
+    <meta property="og:title" content="Final Touch Cleaners | Premium Laundry in Kondhwa">
+    <meta property="og:description" content="Professional laundry and steam press starting at ₹8. Free pickup and delivery in Kondhwa Budruk.">
+    <meta property="og:type" content="website">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS Variables for easy color changes */
+        :root {
+            --primary-blue: #0056b3;
+            --light-blue: #e6f0fa;
+            --primary-green: #25D366; /* WhatsApp Green */
+            --dark-text: #333333;
+            --light-text: #777777;
+            --white: #ffffff;
+            --bg-gray: #f9f9f9;
+            --accent-color: #ff9800;
+        }
+
+        /* Global Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { color: var(--dark-text); line-height: 1.6; background-color: var(--white); overflow-x: hidden; }
+
+        /* Typography & Utilities */
+        h1, h2, h3 { color: var(--primary-blue); margin-bottom: 15px; }
+        p { margin-bottom: 15px; }
+        .container { width: 90%; max-width: 1200px; margin: auto; padding: 80px 0; }
+        .text-center { text-align: center; }
+        .section-title { font-size: 2.2rem; font-weight: 700; position: relative; display: inline-block; margin-bottom: 40px; }
+        .section-title::after { content: ''; width: 50px; height: 3px; background: var(--accent-color); position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+        
+        /* Buttons */
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.3s; border: none; cursor: pointer; }
+        .btn-blue { background: var(--primary-blue); color: var(--white); }
+        .btn-blue:hover { background: #004494; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,86,179,0.3); }
+        .btn-green { background: var(--primary-green); color: var(--white); }
+        .btn-green:hover { background: #1ebd55; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(37,211,102,0.3); }
+        .btn-outline { border: 2px solid var(--primary-blue); color: var(--primary-blue); background: transparent; }
+        .btn-outline:hover { background: var(--primary-blue); color: var(--white); }
+
+        /* Navigation */
+        header { background: var(--white); padding: 15px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav { display: flex; justify-content: space-between; align-items: center; width: 90%; max-width: 1200px; margin: auto; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--primary-blue); text-decoration: none; display: flex; align-items: center; gap: 10px;}
+        .logo i { color: var(--primary-blue); font-size: 1.5rem; }
+        .logo span { color: var(--accent-color); }
+        .nav-links { list-style: none; display: flex; gap: 25px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--dark-text); font-weight: 600; transition: 0.3s; }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .mobile-menu { display: none; font-size: 24px; cursor: pointer; color: var(--primary-blue); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0, 86, 179, 0.8), rgba(0, 86, 179, 0.8)), url('https://images.unsplash.com/photo-1545173168-9f1947eebb7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover; color: var(--white); text-align: center; padding: 120px 20px; }
+        .hero h1 { color: var(--white); font-size: 3rem; margin-bottom: 20px; text-shadow: 0 2px 5px rgba(0,0,0,0.3); }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; font-weight: 300; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .hero-buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+
+        /* Pricing Banner */
+        .pricing-banner { background: var(--light-blue); text-align: center; padding: 40px 20px; border-bottom: 3px solid #cce0ff; }
+        .pricing-banner h2 { color: var(--primary-blue); font-size: 2rem; margin-bottom: 10px; }
+        .price-highlight { font-size: 3rem; font-weight: 700; color: var(--accent-color); display: block; margin: 10px 0; }
+        
+        /* Services Section */
+        .services { background: var(--bg-gray); }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .service-card { background: var(--white); padding: 40px 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); text-align: center; transition: all 0.3s ease; border-bottom: 4px solid transparent; }
+        .service-card:hover { transform: translateY(-10px); border-bottom: 4px solid var(--primary-blue); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .service-icon { width: 80px; height: 80px; background: var(--light-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; }
+        .service-icon i { font-size: 2rem; color: var(--primary-blue); }
+        .service-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+        .service-card p { color: var(--light-text); font-size: 0.95rem; }
+
+        /* Pricing Table */
+        .price-table-container { overflow-x: auto; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        th { background: var(--primary-blue); color: var(--white); padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #eee; text-align: left; }
+        tr:last-child td { border-bottom: none; }
+        tr:nth-child(even) { background: #fdfdfd; }
+        .price-tag { font-weight: 700; color: var(--primary-blue); }
+
+        /* Features/Why Choose Us */
+        .features-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 50px; }
+        .features-content { flex: 1; min-width: 300px; }
+        .features-image { flex: 1; min-width: 300px; }
+        .features-image img { width: 100%; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .feature-item { display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px; }
+        .feature-item i { font-size: 1.5rem; color: var(--primary-green); margin-top: 5px; }
+        .feature-item h4 { color: var(--dark-text); margin-bottom: 5px; }
+
+        /* Testimonials */
+        .testimonials { background: var(--bg-gray); }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px; }
+        .testimonial-card { background: var(--white); padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); position: relative; }
+        .testimonial-card i.quote { position: absolute; top: 20px; right: 20px; font-size: 2rem; color: #eee; }
+        .stars { color: #ffc107; margin-bottom: 10px; }
+        .client-info { display: flex; align-items: center; gap: 10px; margin-top: 20px; }
+        .client-info h4 { margin: 0; font-size: 1rem; color: var(--dark-text); }
+        .client-info p { margin: 0; font-size: 0.8rem; color: var(--light-text); }
+
+        /* FAQ Section */
+        .faq-item { background: var(--white); border: 1px solid #eee; margin-bottom: 10px; border-radius: 8px; overflow: hidden; }
+        .faq-question { padding: 15px 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: var(--primary-blue); }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: 0.3s ease-out; color: var(--light-text); }
+        .faq-item.active .faq-answer { padding: 15px 20px; max-height: 200px; border-top: 1px solid #eee; }
+
+        /* Contact Section */
+        .contact { background: var(--primary-blue); color: var(--white); }
+        .contact .section-title { color: var(--white); }
+        .contact .section-title::after { background: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .contact-box { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 10px; text-align: center; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(5px); }
+        .contact-box i { font-size: 2.5rem; color: var(--accent-color); margin-bottom: 15px; }
+        .contact-box h3 { color: var(--white); font-size: 1.2rem; }
+        .contact-box p, .contact-box a { color: var(--light-blue); text-decoration: none; font-size: 1rem; }
+        .contact-box a:hover { color: var(--white); text-decoration: underline; }
+
+        /* Map */
+        .map-container { margin-top: 50px; border-radius: 15px; overflow: hidden; border: 4px solid rgba(255,255,255,0.2); height: 350px; }
+
+        /* Footer */
+        footer { background: #003366; color: var(--white); text-align: center; padding: 25px 0; border-top: 1px solid rgba(255,255,255,0.1); }
+        footer p { margin: 0; font-size: 0.9rem; color: #b3d1ff; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu { display: block; }
+            .nav-links { position: absolute; top: 100%; left: 0; width: 100%; background: var(--white); flex-direction: column; padding: 20px 0; box-shadow: 0 5px 10px rgba(0,0,0,0.1); clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); transition: 0.4s ease-in-out; gap: 15px; }
+            .nav-links.active { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1rem; }
+            .price-highlight { font-size: 2.5rem; }
+            .section-title { font-size: 1.8rem; }
+            .features-wrap { flex-direction: column-reverse; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <i class="fas fa-tshirt"></i>
+                Final Touch <span>Cleaners</span>
+            </a>
+            <i class="fas fa-bars mobile-menu" id="menu-btn"></i>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+919876543210" class="btn btn-blue" style="color: white; padding: 8px 20px;"><i class="fas fa-phone-alt"></i> Call Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Fresh, Clean, and Ready to Wear</h1>
+        <p>Premium laundry, dry cleaning, and steam ironing services in Kondhwa Budruk, Pune. We handle your clothes with the utmost care.</p>
+        <div class="hero-buttons">
+            <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20inquire%20about%20your%20laundry%20services." target="_blank" class="btn btn-green">
+                <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+            <a href="#services" class="btn btn-outline" style="color: var(--white); border-color: var(--white);">
+                Our Services
+            </a>
+        </div>
+    </section>
+
+    <!-- Pricing Banner -->
+    <section class="pricing-banner">
+        <div class="container" style="padding: 0;">
+            <h2>Unbeatable Prices in Kondhwa!</h2>
+            <p>Get your everyday clothes looking crisp and professional.</p>
+            <span class="price-highlight">Steam Press starting at just ₹8 / cloth</span>
+            <p><strong>Free Pickup & Delivery</strong> on orders above ₹300.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container text-center">
+            <h2 class="section-title">Our Premium Services</h2>
+            <p>We provide a wide range of garment care services tailored to your needs.</p>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-socks"></i>
+                    </div>
+                    <h3>Wash & Fold</h3>
+                    <p>Perfect for your everyday laundry. Clothes are washed, neatly folded, and packed fresh.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Steam Press / Ironing</h3>
+                    <p>Professional steam ironing to remove stubborn wrinkles and give your clothes a crisp finish.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Dry Cleaning</h3>
+                    <p>Specialized care for suits, sarees, blankets, and delicate fabrics that require gentle cleaning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table Section -->
+    <section class="container" id="pricing">
+        <div class="text-center">
+            <h2 class="section-title">Detailed Pricing</h2>
+            <p>Transparent rates for all your laundry needs.</p>
+        </div>
+        <div class="price-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service Category</th>
+                        <th>Item Type</th>
+                        <th>Rate (Starting from)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Steam Press</strong></td>
+                        <td>Shirt / T-Shirt / Trouser</td>
+                        <td class="price-tag">₹8 / unit</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Wash & Iron</strong></td>
+                        <td>Everyday Wear (Cotton/Daily)</td>
+                        <td class="price-tag">₹45 / kg</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dry Cleaning</strong></td>
+                        <td>Men's Suit (2-piece)</td>
+                        <td class="price-tag">₹250</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dry Cleaning</strong></td>
+                        <td>Silk Saree</td>
+                        <td class="price-tag">₹180</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Heavy Items</strong></td>
+                        <td>Double Blanket / Comforter</td>
+                        <td class="price-tag">₹350</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Curtains</strong></td>
+                        <td>Per Panel (Wash & Press)</td>
+                        <td class="price-tag">₹120</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="text-center" style="margin-top: 20px; font-size: 0.9rem; color: var(--light-text);">* Prices may vary based on fabric type and urgency. Express service available at additional cost.</p>
+    </section>
+
+    <!-- About / Why Choose Us -->
+    <section class="container" id="about">
+        <div class="features-wrap">
+            <div class="features-content">
+                <h2 class="section-title">Why Choose Final Touch Cleaners?</h2>
+                <p>Located in the heart of Kondhwa Budruk, Pune, we are dedicated to providing fast, reliable, and affordable laundry services to our community.</p>
+                
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h4>Top-Quality Care</h4>
+                        <p style="font-size: 0.9rem; color: var(--light-text);">We use eco-friendly detergents and advanced equipment to ensure your clothes last longer.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <div>
+                        <h4>Express Delivery Available</h4>
+                        <p style="font-size: 0.9rem; color: var(--light-text);">Need it quick? Ask about our 24-hour express return service.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-rupee-sign"></i>
+                    <div>
+                        <h4>Affordable Pricing</h4>
+                        <p style="font-size: 0.9rem; color: var(--light-text);">Transparent pricing with absolutely no hidden charges. Ironing from just ₹8.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="features-image">
+                <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Folded Laundry">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excellent service! My white shirts came back looking brand new. The steam press is much better than what I used to get elsewhere in Kondhwa."</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <p>Kondhwa Budruk Resident</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Very professional and punctual. They picked up my heavy blankets and delivered them perfectly cleaned within 3 days. Highly recommended!"</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Sana Khan</h4>
+                            <p>NIBM Area</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right quote"></i>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"The best part is their WhatsApp booking. Just a message and someone is at the door for pickup. Great convenience for working professionals."</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Amit Patel</h4>
+                            <p>Sobha Garnet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container">
+        <div class="text-center">
+            <h2 class="section-title">Common Questions</h2>
+        </div>
+        <div style="max-width: 800px; margin: 40px auto 0;">
+            <div class="faq-item">
+                <div class="faq-question">Do you offer free pickup and delivery? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes, we offer free pickup and delivery in the Kondhwa area for all orders above ₹300. For smaller orders, a nominal fee of ₹30 is charged.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How long does the cleaning take? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Standard laundry takes 48 hours. Steam pressing is usually done in 24 hours. We also offer Same-Day Express Service for urgent needs.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I pay for the service? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">We accept cash on delivery, UPI (GPay, PhonePe, Paytm), and major credit/debit cards at our shop.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p>Ready to schedule a pickup or have questions? Reach out to us today!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>Shop No. 4, Main Road,<br>Kondhwa Budruk, Pune - 411048</p>
+                </div>
+                <div class="contact-box">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p>Landline: <a href="tel:02012345678">020-12345678</a></p>
+                </div>
+                <div class="contact-box">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Send us a message for quick booking and inquiries.</p>
+                    <a href="https://wa.me/919876543210" target="_blank" style="display:inline-block; margin-top:10px; font-weight:bold;"><i class="fab fa-whatsapp"></i> Chat Now</a>
+                </div>
+            </div>
+
+            <!-- Google Maps Embed (Placeholder location for Kondhwa Budruk) -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15138.83477124115!2d73.88293755!3d18.45155185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2eab029e0066b%3A0xc623f993d05e263c!2sKondhwa%20Budruk%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="padding: 0;">
+            <p>&copy; 2026 Final Touch Cleaners, Kondhwa Pune. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu & Interactivity -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            if(navLinks.classList.contains('active')){
+                menuBtn.classList.replace('fa-bars', 'fa-times');
+            } else {
+                menuBtn.classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuBtn.classList.replace('fa-times', 'fa-bars');
+            });
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+                
+                // Optional: Close other FAQs when opening one
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
